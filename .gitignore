@@ -1,0 +1,33 @@
+# 编译文件
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# 依赖和缓存
+/vendor/
+/.idea/
+/.vscode/
+*.swp
+*.swo
+*~
+
+# 日志和临时文件
+*.log
+*.tmp
+*.temp
+
+# Go 工作区文件
+/go.work
+/go.work.sum
+
+# 二进制文件（如果直接在项目根目录编译）
+/main
+/my-gin-project
+
+# 调试文件
+__debug_bin
+*.dSYM/
